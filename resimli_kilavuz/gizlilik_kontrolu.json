@@ -1,0 +1,326 @@
+{
+ "01_kurulum_sartlar.png": {
+  "sha256": "442799bcd6d442695469ec69f1e2d2dd3873e9c1896c082a4d3e5cea43a7e50b",
+  "size": [
+   598,
+   464
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "02_kurulum_gorev.png": {
+  "sha256": "30eb15e55c690f15ae75911e552cc58e7a969b9a1076f4a5d9306cf2b78f0205",
+  "size": [
+   598,
+   464
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "03_ana_bos.png": {
+  "sha256": "d89add3988a9f129f80d2cb26c606b70faf18e9e40a94afaa3931305f3cbdf28",
+  "size": [
+   1182,
+   932
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "04_udf_sec.png": {
+  "sha256": "dec4d85e055d2a83f6574babbcca9c244361c1653c2185c8712a605aec154963",
+  "size": [
+   1182,
+   932
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "05_taraf_kontrol.png": {
+  "sha256": "29a3b7fb71e1af5a0037ee878c0414ac5226066feb6d235da4999d7b826a23bf",
+  "size": [
+   1002,
+   682
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "06_giris_dolu.png": {
+  "sha256": "42815b87b2275f8072c61b71b495cd94f22cd4a444bf2ba05e204f4d6dd70053",
+  "size": [
+   1182,
+   932
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "07_temsilci.png": {
+  "sha256": "2b3f1d4e5f60841f09fc7ece221b1e8bbd1900ba8be2816e6b3d8e497a02b414",
+  "size": [
+   882,
+   592
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "08_teklif.png": {
+  "sha256": "849c0a51b99a064d95c704dc62db6a2d35ebb408d5c8b3790a444a81291ee98f",
+  "size": [
+   1182,
+   932
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "09_bicim.png": {
+  "sha256": "263f5078bb6ba233964c1b0471261ea3eadefde465d81b7a10d671c4ca7520f9",
+  "size": [
+   1182,
+   932
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "10_rapor.png": {
+  "sha256": "11780881d1a76c7893a22719d5ac498256732c4a992489d2f3f4186591b782cf",
+  "size": [
+   1182,
+   932
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "11_rapor_taksit.png": {
+  "sha256": "ed53ba2b50d7762129f4f941f7037f57c2b1552d94b0871c43b4f83e4de26c57",
+  "size": [
+   1182,
+   932
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "12_rapor_ayrinti.png": {
+  "sha256": "af4657b5150590a82dfaf878d11677ae949fca7deb3ddd03f9c1afdd691362f0",
+  "size": [
+   1002,
+   792
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "13_rapor_olumsuz.png": {
+  "sha256": "369dfeee48bd9a63c3d2adecce5a69934913e0e9b44f9d647c037fc97d35d7f5",
+  "size": [
+   1182,
+   932
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "14_tutanak.png": {
+  "sha256": "67106453836f52b7d6c914a2a4db5447607e3cc4f3db90ac3154e97d1d2cc906",
+  "size": [
+   1182,
+   932
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "15_ek_sure.png": {
+  "sha256": "edcf58372f919c95085290f81844295b2ffa0bb8c472a9c7ea48c8f5a37710bc",
+  "size": [
+   1182,
+   932
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "16_talimat.png": {
+  "sha256": "2b4d0bd12e99f3e2c773932262bd7da9960c813ad626a15e22a8273377688435",
+  "size": [
+   1182,
+   932
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "17_segbis.png": {
+  "sha256": "20862f3121565167655922af78c3ac7fee7543627ce4e0d92509eb9644655728",
+  "size": [
+   1182,
+   932
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "18_tebligat.png": {
+  "sha256": "c1d363b414f5e961389149e796cb0239aaedb6c97758f364a014b1817f2226c0",
+  "size": [
+   1182,
+   932
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "19_masraf_belgesi.png": {
+  "sha256": "2af75284f63e2337aa5204c7586a9d848a73b46f11decaaf40eb1f7abc345f3e",
+  "size": [
+   1182,
+   932
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "20_onizleme.png": {
+  "sha256": "a36c0f5387816a2c8c81107278db2ef01b01a97728aa41bf265840a2b9e44d39",
+  "size": [
+   1102,
+   892
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "21_teslim.png": {
+  "sha256": "a4c7f063a1184a4b40afd8de1e8496ec7aa42dd5f9ad8e47e2c0ffa7fc8c6425",
+  "size": [
+   1182,
+   932
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "22_kaydet.png": {
+  "sha256": "3995424f5b9ea03ff7bcdb747382babe29b6981ef22ebacc60fc78e7fd26f71f",
+  "size": [
+   1182,
+   932
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "23_dosyalarim.png": {
+  "sha256": "829396f1bab85130bfa93137ad445a4e2b90cf1f9265f5fa52cf8cdde2eef15a",
+  "size": [
+   1182,
+   552
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "24_ozet.png": {
+  "sha256": "2f26cc9acef0c6b59269e1ed29f8dfeefb57151db9e367f952239e85ac6f2c1f",
+  "size": [
+   1002,
+   792
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "25_takvim.png": {
+  "sha256": "2ce7049f30d2f8d13e06fe9c5ee0cf4e1580fba0ae07537ee1eb76eb01f6ebe5",
+  "size": [
+   1002,
+   792
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "26_gecmis.png": {
+  "sha256": "1eb0b21de3886b5897ccbb3d76cce22cfa74676ef90a9769a9ab8298cef0a730",
+  "size": [
+   1002,
+   792
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "27_son_kontrol.png": {
+  "sha256": "5238f6df6198b9338508815b64cac7cf833147e7c714f1864f5183a59aa7e280",
+  "size": [
+   942,
+   732
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "28_masraf_takip.png": {
+  "sha256": "c2bbaa043ac78e2c6344fe6364148b4624cc1ad4334e231ba7a6bf6e3f1e50ba",
+  "size": [
+   1002,
+   792
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "29_plan_ekle.png": {
+  "sha256": "b36666acececae2377bde9db11ace197850f770401ad1f1e10f45c7e2befcc33",
+  "size": [
+   702,
+   462
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "30_taksit_takip.png": {
+  "sha256": "65eef516d10d606f7e9c9404d397a8fce3ef0cb04f759a67effd8896b6077814",
+  "size": [
+   1002,
+   792
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "31_kismi.png": {
+  "sha256": "ee618dd23c8eb64e59a6bff0026e67bbfdb46b75bfd9a9c4029b3d58f1c9705f",
+  "size": [
+   1002,
+   792
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "32_kaynak.png": {
+  "sha256": "6dd872575855641693f503ec767ebf0b46edc6e711a1178e38d5374af6989b1f",
+  "size": [
+   1002,
+   792
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "33_kaynak_ekle.png": {
+  "sha256": "0fdb125dee6297b1ef49da764f519eb8d1fba610273c28b06e0b7377396fdda4",
+  "size": [
+   752,
+   472
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "34_kilavuz.png": {
+  "sha256": "d66e763ae42b90e3d4972f22534087d08dd6853a5640d3bc3275289e5fb57a05",
+  "size": [
+   1152,
+   882
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "35_hatirlatici_ayar.png": {
+  "sha256": "8294071d8a5961b7f013cc0eb75709252eeea6876156b6d30e097d298333807c",
+  "size": [
+   486,
+   319
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ },
+ "36_hatirlatici_uyari.png": {
+  "sha256": "800b6a56791380153cb74e6d409741a0423c8ee547758a847abdb8418fe2fb72",
+  "size": [
+   548,
+   357
+  ],
+  "redactions": [],
+  "kaynak": "uydurma örnek dosya (ÖRNEKKENT 2026/999), 0.6.7"
+ }
+}
