@@ -3,7 +3,7 @@
     "title": "Programı kur",
     "bolum": "Kurulum",
     "steps": [
-      "Uzlastirmaci_Programi_0_6_7_Yonetici_Gerektirmeyen_Kurulum.exe dosyasına çift tıklayın. Yönetici olarak çalıştırmanız gerekmez; kurulum yalnız sizin Windows hesabınıza yapılır.",
+      "Uzlastirmaci_Programi_0_6_8_Yonetici_Gerektirmeyen_Kurulum.exe dosyasına çift tıklayın. Yönetici olarak çalıştırmanız gerekmez; kurulum yalnız sizin Windows hesabınıza yapılır.",
       "Kullanım Şartları ekranında metni okuyun. Kabul ediyorsanız (1) kabul seçeneğini işaretleyin ve (2) İleri düğmesine basın. Kabul etmiyorsanız kurulumu iptal edin.",
       "Program kullanıcı profilinizdeki AppData\\Local\\Programs\\Uzlastirmaci Programi klasörüne kurulur; Program Files kullanılmaz. Kurumunuz program çalıştırmayı engelliyorsa BT birimine başvurun.",
       "Norton gibi bir güvenlik yazılımı ilk açılışta programı tarayabilir; ilk açılış birkaç saniye gecikebilir. Programı art arda açmayın."
