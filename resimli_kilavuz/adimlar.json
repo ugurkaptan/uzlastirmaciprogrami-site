@@ -3,7 +3,7 @@
     "title": "Programı kur",
     "bolum": "Kurulum",
     "steps": [
-      "Uzlastirmaci_Programi_0_6_8_Yonetici_Gerektirmeyen_Kurulum.exe dosyasına çift tıklayın. Yönetici olarak çalıştırmanız gerekmez; kurulum yalnız sizin Windows hesabınıza yapılır.",
+      "Uzlastirmaci_Programi_0_6_9_Yonetici_Gerektirmeyen_Kurulum.exe dosyasına çift tıklayın. Yönetici olarak çalıştırmanız gerekmez; kurulum yalnız sizin Windows hesabınıza yapılır.",
       "Kullanım Şartları ekranında metni okuyun. Kabul ediyorsanız (1) kabul seçeneğini işaretleyin ve (2) İleri düğmesine basın. Kabul etmiyorsanız kurulumu iptal edin.",
       "Program kullanıcı profilinizdeki AppData\\Local\\Programs\\Uzlastirmaci Programi klasörüne kurulur; Program Files kullanılmaz. Kurumunuz program çalıştırmayı engelliyorsa BT birimine başvurun.",
       "Norton gibi bir güvenlik yazılımı ilk açılışta programı tarayabilir; ilk açılış birkaç saniye gecikebilir. Programı art arda açmayın."
@@ -77,7 +77,7 @@
     "steps": [
       "Renkler: sarı program tarafından otomatik eşlendi, mavi önerildi ama eşlenmedi, yeşil sizin onayınızla eşlendi, gri başka tarafa bağlı.",
       "(1) Sarı satırı asıl belgeyle karşılaştırın. Doğruysa (2) Eşleştirmeyi kaydet düğmesine basın; satır yeşile döner ve 0. bölümdeki uyarı kalkar. Yanlışsa üstteki listeden doğru tarafı seçip kaydedin.",
-      "Vasi, veli ve yasal temsilci önerisinde görevlendirmedeki vasi bilgisi, SSÇ sıfatı veya görevlendirme tarihinde 18 yaşından küçük olma dikkate alınır. Asıl kişi reşitse \"Taraf ile ilgili taraf\" kaydı vasi yapılmaz.",
+      "Vasi, veli ve yasal temsilci önerisinde görevlendirmedeki vasi bilgisi, SSÇ sıfatı veya görevlendirme tarihinde 18 yaşından küçük olma dikkate alınır. Kararda adın yanında \"vasi\" yazılan kişi Vasi alınır; temsil edilen kişi reşitse kısıtlama kararını kontrol etmeniz için uyarı verilir. \"Veli\" yazılan kişinin ve görevlendirmedeki vasi satırında yazılan kişinin temsil ettiği kişi suç tarihinde 18 yaşını doldurmuşsa kayıt \"Taraf ile ilgili taraf\" kalır.",
       "Belirsiz durumda program tahmin etmez; eşleşmemiş temsilciyi elle bağlayın. Avukata ayrı teklif formu düzenlenmez."
     ],
     "marks": [],
